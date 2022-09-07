@@ -2,7 +2,7 @@
   <img src="https://media.discordapp.net/attachments/895334913560178698/1016784665308307466/Mushroom-Additions-9-6-2022_1.png">
   <a href="https://www.curseforge.com/minecraft/mc-mods/mushroom-additions"><img src="https://img.shields.io/badge/dynamic/json?color=C7090A&label=Downloads&style=for-the-badge&query=downloadCount&url=https://addons-ecs.forgesvc.net/api/v2/addon/669970&cacheSeconds=3600&logo=curseforge"></a>
   <a href="https://discord.gg/7BSqZa9r3P"><img src="https://img.shields.io/discord/889561210478014504?color=C7090A&label=Discord&logo=Discord&logoColor=C7090A&style=for-the-badge"></a>
-  <a href="https://github.com/KxmischesDomi/MushroomAdditions/blob/main/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=Custom&color=C7090A&&style=for-the-badge"></a>
+  <a href="https://github.com/KxmischesDomi/MushroomAdditionsWiki/blob/main/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=Custom&color=C7090A&&style=for-the-badge"></a>
 </p>
 
 ### Wiki is still in work... Accessible Hyperlinks are existing wiki pages
