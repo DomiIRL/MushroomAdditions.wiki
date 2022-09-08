@@ -1,4 +1,4 @@
-<img align="center" src="https://media.discordapp.net/attachments/995778727399149629/1007367915655409765/title2.png?width=1440&height=433">
+<img align="center" src="https://media.discordapp.net/attachments/895334913560178698/1016784665308307466/Mushroom-Additions-9-6-2022_1.png">
 
 # Glowfly
 <table width="300px" align="right">
