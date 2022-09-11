@@ -1,1 +1,1 @@
-This wiki was made without CSS or JS so please excuse stupid workarounds .-.
+This wiki was made without CSS so please excuse stupid workarounds .-.
