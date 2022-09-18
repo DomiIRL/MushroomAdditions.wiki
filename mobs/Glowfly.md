@@ -92,7 +92,7 @@ Glowflies' collision boxes do not interact with the player or redstone component
 <td>Look at a Glowfly through a Spyglass</td>
 <td><a href="https://minecraft.fandom.com/wiki/Advancement#Adventure">Adventure</a></td>
 <td>/</td>
-<td><code>mushroom:adventure/spyglass_at_glowfly</code></td>
+<td><code>mushroom_additions:adventure/spyglass_at_glowfly</code></td>
 </tr>
 <tr>
 <td><img align="center" width="50px" src="https://user-images.githubusercontent.com/67184131/185746570-e5895660-1f73-4e03-b7bc-82178a08bf81.png"></td>
@@ -100,7 +100,7 @@ Glowflies' collision boxes do not interact with the player or redstone component
 <td>Catch a Glowfly with a Glass Bottle</td>
 <td><a href="./Is-It-the-Wild-Update">Is It the Wild Update?</a></td>
 <td>/</td>
-<td><code>mushroom:glowfly_in_a_glass/</code></td>
+<td><code>mushroom_additions:glowfly_in_a_glass/</code></td>
 </tr>
 <tr>
 <td><img align="center" width="50px" src="https://user-images.githubusercontent.com/67184131/185746642-b589df9c-ea6a-47f9-8a35-1c298faf31e7.png"></td>
@@ -109,7 +109,7 @@ Glowflies' collision boxes do not interact with the player or redstone component
 <td><a href="./Watch-Out">Watch Out!</a></td>
 <td>Get healed by a glowfly with the result of the <a href="./Glowfly-Health-Gained"><code>glowfly_health_gained</code></a> statistic is equal to or greater than 20.
 </td>
-<td><code>mushroom:adventure/glowfly_regenerate_full</code></td>
+<td><code>mushroom_additions:adventure/glowfly_regenerate_full</code></td>
 </tr>
 </tbody>
 </table>

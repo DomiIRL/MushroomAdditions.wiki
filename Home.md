@@ -8,7 +8,7 @@
 ### Wiki is still in work... Accessible Hyperlinks are existing wiki pages
 
 ## About
-The Mushroom Update Mod is a mod developed by [KxmischesDomi](https://github.com/KxmischesDomi) with much help from [Marb7e](https://www.youtube.com/channel/UCQ7pG16_D6phHOqTLFGL2hA)
+The Mushroom Additions Mod is a mod developed by [KxmischesDomi](https://github.com/KxmischesDomi) with much help from [Marb7e](https://www.youtube.com/channel/UCQ7pG16_D6phHOqTLFGL2hA)
 for Music and Sound Composition and [Vodka](https://solo.to/vodkamc) for textures.
 
 ## Features

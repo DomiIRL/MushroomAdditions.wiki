@@ -16,7 +16,7 @@ Drink a colored [Glow Mushroom Stew](./Glow-Mushroom-Stew)
 Consume a [glow mushroom stew](./Glow Mushroom Stew) obtained by a [glow mooshroom](./Glow-Mooshroom) that was colored before using flowers.
 
 ## Resource location
-`mushroom:husbandry/drink_colored_glow_stew`
+`mushroom_additions:husbandry/drink_colored_glow_stew`
 
 ## Reference
 The Colormatic advancement is a reference to the **Colormatic** splash text from minecraft that can appear in the main menu.

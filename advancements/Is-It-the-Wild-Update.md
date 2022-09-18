@@ -16,7 +16,7 @@ Look at a Glowfly through a Spyglass
 /
 
 ## Resource location
-`mushroom:adventure/spyglass_at_glowfly`
+`mushroom_additions:adventure/spyglass_at_glowfly`
 
 ## Reference
 The Is the Wild Update advancement is a reference to the cancelled firefly that should have been added into 1.19, the Wild Update.

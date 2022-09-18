@@ -16,8 +16,7 @@ Use Glowflies to heal 20 HP
 Get healed by a [glowfly](./Glowfly) with the result of the [`glowfly_health_gained`](./Glowfly-Health-Gained) statistic is equal to or greater than 20.
 
 ## Resource location
-`mushroom:adventure/glowfly_regenerate_full`
+`mushroom_additions:adventure/glowfly_regenerate_full`
 
 ## Reference
 The Hopes and Dreams Advancement is a reference to an Undertale song [Hopes and Dreams](https://undertale.fandom.com/wiki/Hopes_and_Dreams).
-It is the song AnimalMace uses the most for their videos.

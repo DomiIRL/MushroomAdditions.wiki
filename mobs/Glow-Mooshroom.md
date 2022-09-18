@@ -143,7 +143,7 @@ Different to all other mobs, glow mooshrooms don't lose their color when the glo
 Feeding glow mooshrooms a wither rose damages them 0.5 hearts.
 
 <table>
-<thead>mushroom:husbandry/drink_colored_glow_stew
+<thead>mushroom_additions:husbandry/drink_colored_glow_stew
 <th>Flower</th>
 <th>Color</th>
 </thead>
@@ -241,7 +241,7 @@ Feeding glow mooshrooms a wither rose damages them 0.5 hearts.
       <td>Drink a colored <a href="./Glow-Mushroom-Stew">Glow Mushroom Stew</a></td>
       <td><a href="https://minecraft.fandom.com/wiki/Advancement#Husbandry">Husbandry</a></td>
       <td>Consume a <a href="./Glow-Mushroom-Stew">Glow Mushroom Stew</a> obtained by a Glow Mooshroom that was colored before using flowers</td>
-      <td><code>mushroom:husbandry/drink_colored_glow_stew</code></td>
+      <td><code>mushroom_additions:husbandry/drink_colored_glow_stew</code></td>
     </tr>
     <tr>
       <td><img align="center" width="50px" src="https://user-images.githubusercontent.com/67184131/185767574-75b4e0e1-beaf-491d-9ff3-4c834b71052b.png"></td>

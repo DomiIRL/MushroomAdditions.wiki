@@ -16,7 +16,7 @@ Catch a glowfly with a Glass Bottle
 /
 
 ## Resource location
-`mushroom:adventure/glowfly_in_a_glass`
+`mushroom_additions:adventure/glowfly_in_a_glass`
 
 ## Reference
 The Watch Out! Advancement is a reference to the game Zelda Ocarina.  

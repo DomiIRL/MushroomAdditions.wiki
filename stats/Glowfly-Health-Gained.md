@@ -9,4 +9,4 @@ A player statistic that keeps track of the amount of health a player has gained 
 Used by the [Hopes and Dreams](./Hopes-and-Dreams) Advancement to keep track of the amount of health a player has gained from glowflies.
 
 ## Resource Location
-`mushroom:glowfly_health_gained`
+`mushroom_additions:glowfly_health_gained`
