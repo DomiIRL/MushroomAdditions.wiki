@@ -5,34 +5,32 @@
 - Items
 	- [Glow Mushroom Stew](./Glow-Mushroom-Stew)
 	- [Shroom Glider](./Shroom-Glider)
-	- Puff Spores
-	- Music Disc
+	- [Puff Spores](./Puff-Spores)
+	- [Music Disc](./Music-Disc)
 - Blocks
 	- [Glow Mushroom](./Glow-Mushroom)
 	- [Glow Mushroom Block](./Glow-Mushroom-Block)
-	- Glowfly in glass
+	- [Glowfly In A Glass](./Glowfly-In-A-Glass)
 - Mobs
-	- Shroom Pal
-	- Puff Creeper
+	- [Shroom Pal](./Shroom-Pal)
+	- [Puff Creeper](./Puff-Creeper)
 	- [Glow Mooshroom](./Glow-Mooshroom)
 	- [Glowfly](./Glowfly)
 - Advancements
-	- Saprotrophic Pals
-	- Old Friend
-	- Calm Flight Attendant
+	- [Saprotrophic Pals](./Saprotrophic-Pals)
+	- [Old Friend](./Old-Friend)
+	- [Calm Flight Attendant](./Calm-Flight-Attendant)
 	- [Colormatic](./Colormatic)
 	- [Is It the Wild Update?](./Is-It-the-Wild-Update)
 	- [Watch out!](./Watch-Out)
 	- [Hopes and Dreams](./Hopes-and-Dreams)
-	- Something stinks here
-- Music
-	- Marb7e - Twilight
+	- [Something stinks here](./Something-Stinks-Here)
 - Paintings
-  	- Fishing Trip
+  	- [Fishing Trip](./Fishing-Trip)
 - Biomes
-	- Shroom Caves
-	- Glowing Shroom Caves
+	- [Shroom Caves](./Shroom-Caves)
+	- [Glowing Shroom Caves](./Glowing-Shroom-Caves)
 - Features
-	- Huge Glow Mushroom
+	- [Huge Glow Mushroom](./Huge-Glow-Mushroom)
 - Stats
 	- [Glowfly Health Gained](./Glowfly-Health-Gained)
