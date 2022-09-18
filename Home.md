@@ -5,7 +5,7 @@
   <a href="https://github.com/KxmischesDomi/MushroomAdditionsWiki/blob/main/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=Custom&color=C7090A&&style=for-the-badge"></a>
 </p>
 
-### Wiki is still in work... Accessible Hyperlinks are existing wiki pages
+### Wiki is still in work... Some stuff may be wrong or styles can be broken.
 
 ## About
 The Mushroom Additions Mod is a mod developed by [KxmischesDomi](https://github.com/KxmischesDomi) with much help from [Marb7e](https://www.youtube.com/channel/UCQ7pG16_D6phHOqTLFGL2hA)
